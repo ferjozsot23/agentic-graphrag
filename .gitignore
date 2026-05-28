@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+graph_cache.pkl
+.DS_Store
+.idea/
+.vscode/
+chromadb/
+chroma_data/
